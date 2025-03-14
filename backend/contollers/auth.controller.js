@@ -29,7 +29,7 @@ module.exports.signUp = async (req, res) => {
       service: "gmail", // ou un autre service
       auth: {
         user: "bouananiouahid@gmail.com", //  adresse email
-        pass: "njxiepkddcyrcqaf", // un mot de passe d'application
+        pass: "", // un mot de passe d'application
       },
     });
 
